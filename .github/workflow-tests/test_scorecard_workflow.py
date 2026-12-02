@@ -10,8 +10,8 @@ import yaml
 ROOT = Path(__file__).resolve().parents[2]
 REVIEWED_ACTION = "ossf/scorecard-action@fa7117db83c52d787ae5a89f350999701505d78e"
 REVIEWED_REPORT = {
-    "version": "v5.6.0",
-    "commit": "61e84743356275f6ffca23b1b2f2cb945e19eb96",
+    "version": "v5.7.0",
+    "commit": "d7552fb3cdc05e9f6426177d3328887304fce554",
 }
 ALLOWED = {
     "actions/checkout",
