@@ -94,7 +94,7 @@ class ScorecardWorkflowTests(unittest.TestCase):
         validate(self.workflow)
         guard = runpy.run_path(str(ROOT / "scripts/validate_scorecard_json.py"))
         fixture = json.loads(
-            (ROOT / "tests/fixtures/scorecard-v5.6.0.json").read_text()
+            (ROOT / "tests/fixtures/scorecard-v5.7.0.json").read_text()
         )
         self.assertEqual(guard["VERSION"], REVIEWED_REPORT)
         self.assertEqual(fixture["scorecard"], REVIEWED_REPORT)
