@@ -38,7 +38,7 @@ class ScorecardJSONTests(unittest.TestCase):
         # From a v2.5.0 action run: retain every check's score and reason,
         # replacing only repository identity and omitting unrelated metadata.
         result = json.loads(
-            (Path(__file__).parent / "fixtures/scorecard-v5.6.0.json").read_text()
+            (Path(__file__).parent / "fixtures/scorecard-v5.7.0.json").read_text()
         )
         guard.validate(result, REPO, SHA)
         broken = copy.deepcopy(result)
