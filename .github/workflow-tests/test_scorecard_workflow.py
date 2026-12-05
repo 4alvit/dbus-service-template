@@ -8,7 +8,7 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parents[2]
-REVIEWED_ACTION = "ossf/scorecard-action@fa7117db83c52d787ae5a89f350999701505d78e"
+REVIEWED_ACTION = "ossf/scorecard-action@23f22cd43608bae7a1f1fa2603d7314dee9538a5"
 REVIEWED_REPORT = {
     "version": "v5.7.0",
     "commit": "d7552fb3cdc05e9f6426177d3328887304fce554",
