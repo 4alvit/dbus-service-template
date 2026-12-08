@@ -63,3 +63,5 @@ config.yml
 release-dist/
 bandit-results.json
 A*S.md
+
+AGENTS.md
