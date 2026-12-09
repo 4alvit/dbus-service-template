@@ -5,8 +5,8 @@
 mqtt:
   broker: "{{ mqtt_broker_default }}"
   port: {{ mqtt_port_default }}
-  username: ""  # Optional
-  password: ""  # Optional
+  username: null  # Optional; credentials require use_tls: true
+  password: null
   topic_prefix: "{{ topic_prefix }}"
   client_id: "{{ module_name }}"
   keepalive: 60
@@ -60,6 +60,12 @@ instance: {{ service_instance }}
 initial_soc: 50.0
 capacity_ah: 100.0
 max_power: 5000.0
+
+# Tank capacity and MQTT capacity/remaining values use cubic metres.
+# 1 m³ = 1000 litres. Battery capacity remains in amp-hours.
+tank:
+  capacity: 1.0
+  fluid_type: 0  # 0=Fuel, 1=Fresh water, 2=Waste water
 
 # Logging
 log_level: "INFO"
