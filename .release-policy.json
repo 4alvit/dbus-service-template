@@ -50,7 +50,9 @@
     "toolkit_ref": "2b680c5f7d42780049ee38af90c0e955b6fe0f45"
   },
   "change_scope": {
-    "documentation_paths": ["GOVERNANCE.md"],
+    "documentation_paths": [
+      "GOVERNANCE.md"
+    ],
     "required_paths": [
       "CHANGELOG.md"
     ],
@@ -58,5 +60,8 @@
       "release-security.yml",
       "codeql.yml"
     ]
+  },
+  "release_concurrency": {
+    "queue": "single"
   }
 }
