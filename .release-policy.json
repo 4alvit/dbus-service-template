@@ -22,11 +22,11 @@
   "single_entry_ci": true,
   "version_file": "SOURCE_VERSION",
   "release_notes": "CHANGELOG.md",
-  "toolkit_revision": "da0a3cfb3f5f1b110973b6e12ed0297b8d6c2289",
+  "toolkit_revision": "2b680c5f7d42780049ee38af90c0e955b6fe0f45",
   "versioning": {
     "schema": 1,
     "promotion": "promote-bytes",
-    "toolkit_revision": "da0a3cfb3f5f1b110973b6e12ed0297b8d6c2289",
+    "toolkit_revision": "2b680c5f7d42780049ee38af90c0e955b6fe0f45",
     "files": [
       {
         "path": "SOURCE_VERSION",
@@ -47,7 +47,7 @@
     ]
   },
   "fuzzing": {
-    "toolkit_ref": "da0a3cfb3f5f1b110973b6e12ed0297b8d6c2289"
+    "toolkit_ref": "2b680c5f7d42780049ee38af90c0e955b6fe0f45"
   },
   "change_scope": {
     "documentation_paths": ["GOVERNANCE.md"],
