@@ -4,7 +4,8 @@
     "release-security.yml",
     "codeql.yml",
     "dependency-review.yml",
-    "toolkit-drift.yml"
+    "toolkit-drift.yml",
+    "workflow-syntax.yml"
   ],
   "artifact_pattern": "release-assets*",
   "local_checks": [
