@@ -20,6 +20,7 @@ import release_version_adapter as adapter
 import stage_release_assets as staging
 import verify_template_source as acceptance
 import version_plan as versions
+import version_state
 import version_receipt as receipts
 
 
@@ -42,7 +43,7 @@ class TemplateSourceTest(unittest.TestCase):
         self.sha = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=self.root, text=True).strip()
         self.policy = json.loads((self.root / ".release-policy.json").read_text())
         self.config = json.loads((self.root / ".release-package.json").read_text())
-        self.base = versions.read_base_version(self.root, self.policy)
+        self.base = version_state.base_version(self.root, self.policy)
         self.original = (self.root / "SOURCE_VERSION").read_bytes()
         self.environment = patch.dict(os.environ)
         self.environment.start()
@@ -53,7 +54,10 @@ class TemplateSourceTest(unittest.TestCase):
         (self.root / "SOURCE_VERSION").write_bytes(self.original)
         plan = versions.create_plan(self.base, channel, 7, self.sha, self.policy, 7)
         (self.root / ".release-plan.json").write_text(json.dumps(plan))
-        subprocess.run([sys.executable, str(self.root / "scripts/version_plan.py"), "sync",
+        # apply_release_plan stamps a single-source tree and syncs a legacy one,
+        # so one command serves both; the legacy `sync` refuses a tree that
+        # declares version_state, which this repository now does.
+        subprocess.run([sys.executable, str(self.root / "scripts/apply_release_plan.py"),
                         "--root", str(self.root), "--plan", ".release-plan.json"],
                        check=True, capture_output=True)
         return plan
