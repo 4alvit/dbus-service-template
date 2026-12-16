@@ -23,11 +23,11 @@
   "single_entry_ci": true,
   "version_file": "SOURCE_VERSION",
   "release_notes": "CHANGELOG.md",
-  "toolkit_revision": "f4e4630b271ce6c8c4c62d784e2ab38c74e93f75",
+  "toolkit_revision": "4ca9fd7be6ebb96a1dc3f5a26e1e6f0f325b612f",
   "versioning": {
     "schema": 1,
     "promotion": "promote-bytes",
-    "toolkit_revision": "f4e4630b271ce6c8c4c62d784e2ab38c74e93f75",
+    "toolkit_revision": "4ca9fd7be6ebb96a1dc3f5a26e1e6f0f325b612f",
     "files": [
       {
         "path": "SOURCE_VERSION",
@@ -48,7 +48,7 @@
     ]
   },
   "fuzzing": {
-    "toolkit_ref": "f4e4630b271ce6c8c4c62d784e2ab38c74e93f75"
+    "toolkit_ref": "4ca9fd7be6ebb96a1dc3f5a26e1e6f0f325b612f"
   },
   "change_scope": {
     "documentation_paths": [
