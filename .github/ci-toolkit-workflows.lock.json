@@ -1,38 +1,38 @@
 {
   "calls": {
     ".github/workflows/auto-approve.yml": {
-      "auto-approve": "victron-venus/venus-os-ci-toolkit/.github/workflows/auto-approve-reusable.yml@8b4c4f833d000c53f00ab426e598672c2fab339a"
+      "auto-approve": "victron-venus/venus-os-ci-toolkit/.github/workflows/auto-approve-reusable.yml@ed6c5d3e09088c8746877c2a7944ded4783562d0"
     },
     ".github/workflows/auto-merge.yml": {
-      "auto-merge": "victron-venus/venus-os-ci-toolkit/.github/workflows/auto-merge.yml@8b4c4f833d000c53f00ab426e598672c2fab339a"
+      "auto-merge": "victron-venus/venus-os-ci-toolkit/.github/workflows/auto-merge.yml@ed6c5d3e09088c8746877c2a7944ded4783562d0"
     },
     ".github/workflows/coderabbit-autofix.yml": {
-      "request-autofix": "victron-venus/venus-os-ci-toolkit/.github/workflows/coderabbit-autofix-reusable.yml@8b4c4f833d000c53f00ab426e598672c2fab339a"
+      "request-autofix": "victron-venus/venus-os-ci-toolkit/.github/workflows/coderabbit-autofix-reusable.yml@ed6c5d3e09088c8746877c2a7944ded4783562d0"
     },
     ".github/workflows/coderabbit-review.yml": {
-      "request-review": "victron-venus/venus-os-ci-toolkit/.github/workflows/coderabbit-review-reusable.yml@8b4c4f833d000c53f00ab426e598672c2fab339a"
+      "request-review": "victron-venus/venus-os-ci-toolkit/.github/workflows/coderabbit-review-reusable.yml@ed6c5d3e09088c8746877c2a7944ded4783562d0"
     }
   },
   "files": {
-    ".github/workflows/toolkit-auto-approve-reusable-8b4c4f833d000c53f00ab426e598672c2fab339a.yml": {
-      "sha256": "fece04876aeead34f406a98389991324bff669ac3902708a8624fb6fdd4b8065",
+    ".github/workflows/toolkit-auto-approve-reusable-ed6c5d3e09088c8746877c2a7944ded4783562d0.yml": {
+      "sha256": "10db4fb1d24b4aa3943cf0d6584b17c89673fb4ed390ed6c0c31c1d6c3060b8c",
       "source_path": ".github/workflows/auto-approve-reusable.yml",
-      "source_sha": "8b4c4f833d000c53f00ab426e598672c2fab339a"
+      "source_sha": "ed6c5d3e09088c8746877c2a7944ded4783562d0"
     },
-    ".github/workflows/toolkit-auto-merge-8b4c4f833d000c53f00ab426e598672c2fab339a.yml": {
-      "sha256": "96cf650fe41934e82ef785261d6f2cc24c704674626a276fadccef321b38fad6",
+    ".github/workflows/toolkit-auto-merge-ed6c5d3e09088c8746877c2a7944ded4783562d0.yml": {
+      "sha256": "4a6cbb3e4963d39cdad9f2edb56633a550322cae5e74865219e733102d243c34",
       "source_path": ".github/workflows/auto-merge.yml",
-      "source_sha": "8b4c4f833d000c53f00ab426e598672c2fab339a"
+      "source_sha": "ed6c5d3e09088c8746877c2a7944ded4783562d0"
     },
-    ".github/workflows/toolkit-coderabbit-autofix-reusable-8b4c4f833d000c53f00ab426e598672c2fab339a.yml": {
-      "sha256": "89705178c5dbc5e5a05f04cb42e3b35a2d4d561e6567b92f0339d96606f1e647",
+    ".github/workflows/toolkit-coderabbit-autofix-reusable-ed6c5d3e09088c8746877c2a7944ded4783562d0.yml": {
+      "sha256": "792870426b01a943e5e2c7080671377c811aa5e6d1c039aa816ba730b267476f",
       "source_path": ".github/workflows/coderabbit-autofix-reusable.yml",
-      "source_sha": "8b4c4f833d000c53f00ab426e598672c2fab339a"
+      "source_sha": "ed6c5d3e09088c8746877c2a7944ded4783562d0"
     },
-    ".github/workflows/toolkit-coderabbit-review-reusable-8b4c4f833d000c53f00ab426e598672c2fab339a.yml": {
-      "sha256": "1d701501f3ba9753cc9f0b00b31e6cf10f5517f19f24106e8ede335ac94b5993",
+    ".github/workflows/toolkit-coderabbit-review-reusable-ed6c5d3e09088c8746877c2a7944ded4783562d0.yml": {
+      "sha256": "83ff96655dfeb5df5b62e0a6d534c0b8d43245dc3ebdf64b6a9dbd5b40bc6a51",
       "source_path": ".github/workflows/coderabbit-review-reusable.yml",
-      "source_sha": "8b4c4f833d000c53f00ab426e598672c2fab339a"
+      "source_sha": "ed6c5d3e09088c8746877c2a7944ded4783562d0"
     }
   },
   "local": {
